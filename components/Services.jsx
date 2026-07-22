@@ -6,68 +6,86 @@ import { Check } from 'lucide-react';
 const services = [
   {
     title: 'Bridal Makeup',
-    image: 'https://images.unsplash.com/photo-1596178060671-7a80dc8059ea?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
-      'Complete Nikkah, Mehndi, Baraat & Valima looks',
-      'Long-wearing 12+ hour formula',
-      'HD & Airbrush makeup available',
-      'Custom look consultation included',
-      'Touch-up kit provided',
+      'Complete Nikkah, Mehndi, Baraat & Valima bridal looks',
+      'Long-wearing 12+ hour waterproof formula',
+      'HD Airbrush & traditional makeup options',
+      'Pre-bridal skincare routine included',
+      'Custom look consultation & trial session',
+      'Premium Huda Beauty & MAC products',
+      'Touch-up kit provided for the day',
+      'Mehndi & jewellery styling advice',
     ],
   },
   {
     title: 'Party Makeup',
     image: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
-      'Soft-glam to full glam options',
-      'Eid, birthday & event ready',
-      'Professional contouring & highlighting',
-      'Eye makeup from natural to dramatic',
-      'Premium branded products only',
+      'Soft-glam, full-glam & editorial looks',
+      'Eid, birthday, valima & engagement ready',
+      'Professional contouring, highlighting & baking',
+      'Eye looks from natural smokey to dramatic cut-crease',
+      'Lip styling — matte, glossy or ombre',
+      'Premium Charlotte Tilbury & MAC products',
+      'False lashes & lash styling included',
+      'Complete look with hair styling option',
     ],
   },
   {
     title: 'Hair Colour & Balayage',
     image: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
-      'Root touch-ups & full colour',
-      'Hand-painted balayage highlights',
-      'Fashion colours & pastels',
-      'Ammonia-free options available',
-      'Colour consultation included',
-    ],
-  },
-  {
-    title: 'Keratin & Smoothening',
-    image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&h=600&q=80',
-    features: [
-      'Frizz-free results for 3-5 months',
-      'Brazilian & Japanese treatments',
-      'Hair-friendly keratin formulas',
-      'Aftercare guidance provided',
-      'All hair types welcome',
+      'Root touch-ups, full colour & global colour',
+      'Hand-painted balayage & ombré highlights',
+      'Fashion colours — copper, ash, rose gold',
+      'Ammonia-free L\'Oréal Professional options',
+      'Colour consultation & shade matching',
+      'Post-colour Olaplex treatment included',
+      'Highlights, streaks & global blonde',
+      'Fade-proof & long-lasting formulas',
     ],
   },
   {
     title: 'Facials & Hydrafacial',
-    image: 'https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
-      'Deep cleansing & hydration facials',
-      'Hydrafacial for instant glow',
-      'Anti-aging & acne treatments',
+      'Deep cleansing, hydration & glow facials',
+      'Hydrafacial for instant glass-skin effect',
+      'Anti-aging, acne scar & pigmentation treatments',
       'Face massage & lymphatic drainage',
-      'Customised for your skin type',
+      'Gold, pearl & vitamin C facial options',
+      'Customised for oily, dry or combination skin',
+      'LED light therapy add-on available',
+      'Premium Dermalogica & SkinCeuticals products',
     ],
   },
   {
     title: 'Waxing & Hair Removal',
-    image: 'https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
-      'Full body waxing services',
-      'Rica wax for sensitive skin',
-      'Eyebrow shaping & threading',
-      'Upper lip & face threading',
-      'Hygienic private rooms',
+      'Full body, arms, legs & underarm waxing',
+      'Rica wax for sensitive & dry skin',
+      'Eyebrow shaping & face threading',
+      'Upper lip, chin & forehead threading',
+      'Brazilian & Hollywood wax available',
+      'Hygienic private treatment rooms',
+      'Soothing post-wax aloe vera application',
+      'Quick, gentle & virtually painless technique',
+    ],
+  },
+  {
+    title: 'Our Studio',
+    image: 'https://images.unsplash.com/photo-1633681926035-ec1ac984418a?auto=format&fit=crop&w=800&h=600&q=80',
+    features: [
+      'Modern luxury salon in P.E.C.H.S. Karachi',
+      'Private bridal suites for comfort & privacy',
+      'Premium international product brands only',
+      '50+ trained makeup artists & hair stylists',
+      'Relaxing ambiance with aromatherapy',
+      'Separate sections for hair, skin & makeup',
+      'Sanitised tools & highest hygiene standards',
+      'Complimentary consultation on every visit',
     ],
   },
 ];
@@ -99,7 +117,7 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.6 }}
-              className={`grid md:grid-cols-2 gap-12 items-center`}
+              className="grid md:grid-cols-2 gap-12 items-center"
             >
               {/* Image */}
               <div className={`relative rounded-2xl overflow-hidden shadow-2xl ${i % 2 === 1 ? 'md:order-2' : ''}`}>
@@ -111,7 +129,7 @@ export default function Services() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <span className="bg-gold-500 text-black text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider">
-                    Popular Service
+                    {i === 5 ? 'Our Space' : 'Popular Service'}
                   </span>
                 </div>
               </div>
@@ -134,7 +152,7 @@ export default function Services() {
                   href="#appointment"
                   className="inline-flex items-center gap-2 bg-black hover:bg-gold-500 hover:text-black text-white font-bold px-8 py-3.5 rounded transition-all duration-300 text-sm uppercase tracking-wider"
                 >
-                  Book This Service
+                  {i === 5 ? 'Visit Our Studio' : 'Book This Service'}
                 </a>
               </div>
             </motion.div>
