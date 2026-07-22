@@ -8,7 +8,7 @@ export default function About() {
     <section id="about" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
-          {/* Images Side - Professional Layout */}
+          {/* Images Side */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -35,7 +35,7 @@ export default function About() {
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=400&h=300&q=80"
+                  src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=400&h=300&q=80"
                   alt="Hair Styling"
                   className="w-full h-52 object-cover"
                 />
@@ -66,14 +66,19 @@ export default function About() {
             </h2>
             <div className="w-16 h-0.5 bg-gold-500 mb-6" />
             <p className="text-text-light leading-relaxed mb-5">
-              We perform a full spectrum of beauty treatments — bridal & party makeup, 
-              hair colour, keratin, facials and spa rituals. Every service is customised 
+              We perform a full spectrum of beauty treatments — bridal & party makeup,
+              hair colour, keratin, facials and spa rituals. Every service is customised
               to suit your specific needs and preferences.
             </p>
-            <p className="text-text-light leading-relaxed mb-8">
-              Women-owned and run by a team that has spent years perfecting bridal artistry, 
-              colour and skincare. Clients keep coming back for the same reason: a relaxing, 
+            <p className="text-text-light leading-relaxed mb-5">
+              Women-owned and run by a team that has spent years perfecting bridal artistry,
+              colour and skincare. Clients keep coming back for the same reason: a relaxing,
               elegant space, careful consultations, and staff who genuinely care how you leave feeling.
+            </p>
+            <p className="text-text-light leading-relaxed mb-8">
+              Our salon uses only premium international brands — Huda Beauty, MAC, Charlotte Tilbury,
+              Olaplex, and L'Oréal Professional — ensuring every look is flawless and every treatment
+              is gentle yet effective. From your first visit, you'll feel the difference.
             </p>
 
             {/* Stats Row */}

@@ -39,7 +39,7 @@ const services = [
   },
   {
     title: 'Keratin & Smoothening',
-    image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Frizz-free results for 3-5 months',
       'Brazilian & Japanese treatments',
@@ -50,7 +50,7 @@ const services = [
   },
   {
     title: 'Facials & Hydrafacial',
-    image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Deep cleansing & hydration facials',
       'Hydrafacial for instant glow',
@@ -61,7 +61,7 @@ const services = [
   },
   {
     title: 'Waxing & Hair Removal',
-    image: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Full body waxing services',
       'Rica wax for sensitive skin',
@@ -91,7 +91,7 @@ export default function Services() {
         </div>
 
         {/* Services */}
-        <div className="space-y-12">
+        <div className="space-y-16">
           {services.map((service, i) => (
             <motion.div
               key={service.title}
@@ -99,19 +99,17 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.6 }}
-              className={`grid md:grid-cols-2 gap-10 items-center ${
-                i % 2 === 1 ? 'md:direction-rtl' : ''
-              }`}
+              className={`grid md:grid-cols-2 gap-12 items-center`}
             >
               {/* Image */}
-              <div className={`relative rounded-2xl overflow-hidden shadow-xl ${i % 2 === 1 ? 'md:order-2' : ''}`}>
+              <div className={`relative rounded-2xl overflow-hidden shadow-2xl ${i % 2 === 1 ? 'md:order-2' : ''}`}>
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="w-full h-80 md:h-96 object-cover"
+                  className="w-full h-80 md:h-[26rem] object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                <div className="absolute bottom-6 left-6">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-6">
                   <span className="bg-gold-500 text-black text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider">
                     Popular Service
                   </span>
@@ -120,21 +118,21 @@ export default function Services() {
 
               {/* Content */}
               <div className={`${i % 2 === 1 ? 'md:order-1' : ''}`}>
-                <h3 className="font-heading text-3xl text-black mb-3">{service.title}</h3>
-                <div className="w-12 h-0.5 bg-gold-500 mb-5" />
-                <ul className="space-y-3 mb-6">
+                <h3 className="font-heading text-3xl md:text-4xl text-black mb-3">{service.title}</h3>
+                <div className="w-12 h-0.5 bg-gold-500 mb-6" />
+                <ul className="space-y-3.5 mb-8">
                   {service.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-3">
                       <div className="w-5 h-5 rounded-full bg-gold-500 flex items-center justify-center mt-0.5 shrink-0">
                         <Check size={12} className="text-black" />
                       </div>
-                      <span className="text-text-light text-sm leading-relaxed">{feature}</span>
+                      <span className="text-text-light text-[15px] leading-relaxed">{feature}</span>
                     </li>
                   ))}
                 </ul>
                 <a
                   href="#appointment"
-                  className="inline-flex items-center gap-2 bg-black hover:bg-gold-500 hover:text-black text-white font-semibold px-6 py-3 rounded transition-all duration-300 text-sm"
+                  className="inline-flex items-center gap-2 bg-black hover:bg-gold-500 hover:text-black text-white font-bold px-8 py-3.5 rounded transition-all duration-300 text-sm uppercase tracking-wider"
                 >
                   Book This Service
                 </a>
