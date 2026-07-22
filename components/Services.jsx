@@ -61,17 +61,17 @@ const services = [
     ],
   },
   {
-    title: 'Waxing & Hair Removal',
-    image: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&h=600&q=80',
+    title: 'Hair Styling & Treatments',
+    image: '/hair.jpg',
     features: [
-      'Full body, arms, legs & underarm waxing',
-      'Rica wax for sensitive & dry skin',
-      'Eyebrow shaping & face threading',
-      'Upper lip, chin & forehead threading',
-      'Brazilian & Hollywood wax available',
-      'Hygienic private treatment rooms',
-      'Soothing post-wax aloe vera application',
-      'Quick, gentle & virtually painless technique',
+      'Blow-dry, curls, straightening & updos',
+      'Bridal & party hair styling packages',
+      'Keratin, smoothening & rebounding treatments',
+      'Hair spa & deep conditioning rituals',
+      'Olaplex bond repair for damaged hair',
+      'Beach waves, Hollywood curls & braids',
+      'Extensions & volume boosting treatments',
+      'Customised hair care consultation',
     ],
   },
   {
@@ -124,7 +124,7 @@ export default function Services() {
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="w-full h-80 md:h-[26rem] object-cover"
+                  className={`w-full h-80 md:h-[26rem] object-cover ${i === 0 ? 'object-top' : i === 4 ? 'object-top' : ''}`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
