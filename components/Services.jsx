@@ -6,7 +6,7 @@ import { Check } from 'lucide-react';
 const services = [
   {
     title: 'Bridal Makeup',
-    image: 'https://images.unsplash.com/photo-1460978812857-470ed1c77af0?auto=format&fit=crop&w=800&h=600&q=80',
+    image: '/bridal.jpg',
     features: [
       'Complete Nikkah, Mehndi, Baraat & Valima bridal looks',
       'Long-wearing 12+ hour waterproof formula',
