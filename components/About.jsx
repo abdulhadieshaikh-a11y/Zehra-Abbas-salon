@@ -19,7 +19,7 @@ export default function About() {
               {/* Main large image */}
               <div className="col-span-2 relative rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&h=500&q=80"
+                  src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&h=500&q=80"
                   alt="Zehra Abbas Salon Interior"
                   className="w-full h-72 object-cover"
                 />
@@ -28,14 +28,14 @@ export default function About() {
               {/* Two smaller images */}
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&h=300&q=80"
+                  src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=400&h=300&q=80"
                   alt="Makeup Artist at Work"
                   className="w-full h-52 object-cover"
                 />
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=400&h=300&q=80"
+                  src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=400&h=300&q=80"
                   alt="Hair Styling"
                   className="w-full h-52 object-cover"
                 />

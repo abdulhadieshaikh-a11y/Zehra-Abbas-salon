@@ -17,7 +17,7 @@ const services = [
   },
   {
     title: 'Party Makeup',
-    image: 'https://images.unsplash.com/photo-1457972729786-0411a3b2b626?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Soft-glam to full glam options',
       'Eid, birthday & event ready',
@@ -28,7 +28,7 @@ const services = [
   },
   {
     title: 'Hair Colour & Balayage',
-    image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Root touch-ups & full colour',
       'Hand-painted balayage highlights',
@@ -39,7 +39,7 @@ const services = [
   },
   {
     title: 'Keratin & Smoothening',
-    image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Frizz-free results for 3-5 months',
       'Brazilian & Japanese treatments',
@@ -61,7 +61,7 @@ const services = [
   },
   {
     title: 'Waxing & Hair Removal',
-    image: 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Full body waxing services',
       'Rica wax for sensitive skin',

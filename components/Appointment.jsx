@@ -162,7 +162,7 @@ export default function Appointment() {
             className="relative overflow-hidden rounded-2xl"
           >
             <img
-              src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&h=800&q=80"
+              src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=600&h=800&q=80"
               alt="Salon interior"
               className="w-full h-full object-cover"
             />
