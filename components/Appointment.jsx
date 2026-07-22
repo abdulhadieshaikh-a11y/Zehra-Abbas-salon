@@ -10,9 +10,7 @@ const hours = [
 ];
 
 const branches = [
-  { city: 'Karachi', phone: '0321 3314177', address: 'Z173, Block 2, P.E.C.H.S.' },
-  { city: 'Lahore', phone: 'Coming Soon', address: 'Opening Soon' },
-  { city: 'Dubai', phone: 'Coming Soon', address: 'Opening Soon' },
+  { city: 'Karachi — P.E.C.H.S.', phone: '0321 3314177', address: 'Z173, Block 2, P.E.C.H.S., Karachi' },
 ];
 
 export default function Appointment() {

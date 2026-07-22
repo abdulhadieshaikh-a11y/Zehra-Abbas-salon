@@ -8,16 +8,6 @@ const branches = [
     address: 'Z173, Block 2, P.E.C.H.S., Karachi',
     phone: '0321 3314177',
   },
-  {
-    city: 'Lahore',
-    address: 'Opening Soon',
-    phone: 'Coming Soon',
-  },
-  {
-    city: 'Dubai',
-    address: 'Opening Soon',
-    phone: 'Coming Soon',
-  },
 ];
 
 export default function Footer() {
@@ -67,7 +57,7 @@ export default function Footer() {
             </div>
             <p className="text-white/60 text-sm leading-relaxed mb-6">
               A women-owned salon known for bridal artistry, hair colour and calm, 
-              attentive service — in Karachi, with Lahore and Dubai opening soon.
+              attentive service in Karachi.
             </p>
             <div className="flex gap-3">
               <a href="#" className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-gold-500 hover:border-gold-500 hover:text-black transition-all">
