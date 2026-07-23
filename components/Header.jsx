@@ -56,12 +56,13 @@ export default function Header() {
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center shrink-0">
-            <img
-              src="/zehra abass logo.jpg"
-              alt="Zehra Abbas Salon"
-              className="h-10 md:h-12 w-auto object-contain"
-            />
+          <a href="/" className="flex items-center gap-2.5 shrink-0">
+            <span className="font-heading text-xl md:text-2xl text-black leading-none">
+              Zehra Abbas
+            </span>
+            <span className="hidden sm:inline text-[9px] uppercase tracking-[0.18em] text-text-light leading-tight border-l border-gray-300 pl-2.5 py-0.5">
+              Makeup<br />Salon & Spa
+            </span>
           </a>
 
           {/* Desktop Nav */}
