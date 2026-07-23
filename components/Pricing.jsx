@@ -58,7 +58,7 @@ export default function Pricing() {
                 ))}
               </ul>
               <a
-                href="#appointment"
+                href="/book"
                 className="block text-center bg-black hover:bg-gold-500 text-white hover:text-black font-semibold py-3 rounded transition-all duration-300"
               >
                 Book Now

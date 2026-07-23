@@ -6,7 +6,7 @@ import { Check } from 'lucide-react';
 const services = [
   {
     title: 'Bridal Makeup',
-    image: '/bridal.jpg',
+    image: 'https://images.unsplash.com/photo-1774660810791-ffabcc531009?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Complete Nikkah, Mehndi, Baraat & Valima bridal looks',
       'Long-wearing 12+ hour waterproof formula',
@@ -20,7 +20,7 @@ const services = [
   },
   {
     title: 'Party Makeup',
-    image: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1731355771304-bc2f23167bea?auto=format&fit=crop&w=800&h=600&q=80',
     features: [
       'Soft-glam, full-glam & editorial looks',
       'Eid, birthday, valima & engagement ready',
@@ -149,7 +149,7 @@ export default function Services() {
                   ))}
                 </ul>
                 <a
-                  href="#appointment"
+                  href="/book"
                   className="inline-flex items-center gap-2 bg-black hover:bg-gold-500 hover:text-black text-white font-bold px-8 py-3.5 rounded transition-all duration-300 text-sm uppercase tracking-wider"
                 >
                   {i === 5 ? 'Visit Our Studio' : 'Book This Service'}

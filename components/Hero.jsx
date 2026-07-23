@@ -7,6 +7,7 @@ import { ChevronLeft, ChevronRight, Star, MapPin } from 'lucide-react';
 const slides = [
   {
     image: '/pic 1.jpeg',
+    imageMobile: '/pic 2 mobile responsive.jpeg',
     tag: 'Bridal Collection',
     title: 'Royal Bridal Makeup',
     subtitle: 'Step into a world of timeless beauty',
@@ -16,6 +17,7 @@ const slides = [
   },
   {
     image: '/pic 2.jpeg',
+    imageMobile: '/pic 1 mobile responsive.jpeg',
     tag: 'Party Season',
     title: 'Party Makeup',
     subtitle: 'Look stunning at every celebration',
@@ -25,6 +27,7 @@ const slides = [
   },
   {
     image: '/pic 3.jpeg',
+    imageMobile: '/pic 3.jpeg',
     tag: 'Hair Studio',
     title: 'Hair & Styling',
     subtitle: 'Transform your look with expert hands',
@@ -62,7 +65,12 @@ export default function Hero() {
           <img
             src={slides[current].image}
             alt={slides[current].title}
-            className="w-full h-full object-cover object-top"
+            className="hidden md:block w-full h-full object-cover object-top"
+          />
+          <img
+            src={slides[current].imageMobile}
+            alt={slides[current].title}
+            className="block md:hidden w-full h-full object-cover object-top"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/20" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
@@ -128,7 +136,7 @@ export default function Hero() {
               {/* CTA Buttons */}
               <div className="flex flex-wrap gap-4">
                 <a
-                  href="#appointment"
+                  href="/book"
                   className="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-black font-bold px-8 py-4 rounded transition-all duration-300 text-sm uppercase tracking-wider"
                 >
                   Book an Appointment

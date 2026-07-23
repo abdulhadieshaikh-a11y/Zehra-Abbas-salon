@@ -5,12 +5,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Phone, Menu, X, MapPin, Clock, ChevronDown } from 'lucide-react';
 
 const navLinks = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About Us' },
-  { href: '#services', label: 'Our Services' },
-  { href: '#gallery', label: 'Gallery' },
-  { href: '#reviews', label: 'Reviews' },
-  { href: '#contact', label: 'Contact Us' },
+  { href: '/#home', label: 'Home' },
+  { href: '/about', label: 'About Us' },
+  { href: '/#services', label: 'Our Services' },
+  { href: '/#reviews', label: 'Reviews' },
+  { href: '/#appointment', label: 'Contact Us' },
 ];
 
 export default function Header() {
@@ -37,7 +36,7 @@ export default function Header() {
             </div>
             <div className="flex items-center gap-2">
               <MapPin size={12} />
-              <span>Karachi · Lahore · Dubai</span>
+              <span>P.E.C.H.S., Karachi</span>
             </div>
             <div className="flex items-center gap-2">
               <Clock size={12} />
@@ -57,14 +56,12 @@ export default function Header() {
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
-          <a href="#home" className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-black rounded-full flex items-center justify-center">
-              <span className="text-gold-500 font-heading text-xl">Z</span>
-            </div>
-            <div>
-              <h1 className="font-heading text-xl text-black leading-tight">Zehra Abbas</h1>
-              <p className="text-[10px] uppercase tracking-[0.2em] text-text-light">Makeup · Hair · Spa</p>
-            </div>
+          <a href="/" className="flex items-center shrink-0">
+            <img
+              src="/zehra abass logo.jpg"
+              alt="Zehra Abbas Salon"
+              className="h-10 md:h-12 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Nav */}
@@ -84,7 +81,7 @@ export default function Header() {
           {/* CTA + Mobile Toggle */}
           <div className="flex items-center gap-4">
             <a
-              href="#appointment"
+              href="/book"
               className="hidden md:inline-flex bg-gold-500 hover:bg-gold-600 text-black font-semibold px-6 py-2.5 rounded text-sm transition-all duration-300"
             >
               Book Now!
@@ -120,7 +117,7 @@ export default function Header() {
                   </a>
                 ))}
                 <a
-                  href="#appointment"
+                  href="/book"
                   onClick={() => setMobileOpen(false)}
                   className="bg-gold-500 text-black font-semibold px-6 py-3 rounded text-sm text-center mt-2"
                 >
